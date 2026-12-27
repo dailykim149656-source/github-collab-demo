@@ -6,7 +6,7 @@ def recommend(weather):
     """날씨에 맞는 점심 메뉴를 하나 추천합니다."""
     for menu in MENUS:
         if weather in menu["weather"]:
-            return f"오늘 점심은 {menu['name']} 어때요?"
+            return f"오늘 점심은 {menu['name']} 어때요? (약 {menu['price']:,}원)"
     return "오늘 점심은 김치찌개 어때요?"
 
 
